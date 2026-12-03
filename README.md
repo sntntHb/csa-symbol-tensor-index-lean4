@@ -1,5 +1,7 @@
 # Refutation of Problem 9.2 on Common Maximal Subfields for Symbol Algebra Tensor Products (`n >= 4` Composite)
 
+[![Verify Lean 4](https://github.com/sntntHb/csa-symbol-tensor-index-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/csa-symbol-tensor-index-lean4/actions/workflows/verify.yml)
+
 [![Lean 4](https://img.shields.io/badge/Lean-4.36.0-blue.svg)](https://lean-lang.org/)
 [![Concept DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24766196.svg)](https://doi.org/10.5281/zenodo.24766196)
 [![Version DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24766197.svg)](https://doi.org/10.5281/zenodo.24766197)

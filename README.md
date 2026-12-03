@@ -1,6 +1,9 @@
 # Refutation of Problem 9.2 on Common Maximal Subfields for Symbol Algebra Tensor Products (`n >= 4` Composite)
 
 [![Lean 4](https://img.shields.io/badge/Lean-4.36.0-blue.svg)](https://lean-lang.org/)
+[![Concept DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24766196.svg)](https://doi.org/10.5281/zenodo.24766196)
+[![Version DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24766197.svg)](https://doi.org/10.5281/zenodo.24766197)
+[![unsolved-science PR #4079](https://img.shields.io/badge/unsolved--science-PR%20%234079-informational.svg)](https://github.com/Okidoki9903/unsolved-science/pull/4079)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 This repository resolves **Problem 9.2** (`\label{pr2}`) of Auel, Brussel, Garibaldi, and Vishne (*Open Problems on Central Simple Algebras*, *Transformation Groups* 16 (2011), 219–264; [arXiv:1006.3304v2](https://arxiv.org/abs/1006.3304v2)) **negatively for every composite integer $n \ge 4$**, backed by a standalone pure Lean 4 (`v4.36.0`) core formalization and an exact pure-stdlib symbolic verifier.

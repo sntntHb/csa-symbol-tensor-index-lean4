@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software or proof, please cite it as below."
+title: "Refutation of Problem 9.2 (Common Maximal Subfields for Symbol Algebra Tensor Products) in Every Composite Degree n >= 4"
+type: software
+authors:
+  - alias: sntntHb
+    name-particle: ""
+    family-names: sntntHb
+version: 1.0.0
+date-released: 2026-12-03
+license: MIT
+repository-code: "https://github.com/sntntHb/csa-symbol-tensor-index-lean4"
+url: "https://github.com/sntntHb/csa-symbol-tensor-index-lean4"
+keywords:
+  - central simple algebras
+  - symbol algebras
+  - Schur index
+  - maximal subfields
+  - Lean 4
